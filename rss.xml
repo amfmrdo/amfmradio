@@ -6,6 +6,14 @@
                 <link>http://amfmradio.org/</link>
 
                 <item>
+                        <title>2026 Art Gallery</title>
+                        <link>https://amfmradio.org/gallery/gallery2026.html</link>
+                        <guid isPermaLink="true">https://amfmradio.org/gallery/gallery2026.html</guid>
+                        <pubDate>December 31 2026</pubDate>
+                        <description>Added drawings to the 2026 Art Gallery.</description>
+                </item>
+
+                <item>
                         <title>Pokemon Shrine</title>
                         <link>https://amfmradio.org/writings/shrines/pkmn.html</link>
                         <guid isPermaLink="true">https://amfmradio.org/writings/shrines/pkmn.html</guid>
